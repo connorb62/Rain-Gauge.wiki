@@ -44,5 +44,3 @@ Best effort has been made to avoid application crashing and misbehaviour, but re
 # Feedback
 Feedback is greatly appreciated. Please feel free to send feedback in any regard to: 
 - cbell@jeppeboys.co.za
-
-- Published (4 March 2022)
